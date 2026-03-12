@@ -10,6 +10,10 @@ const app = express()
 app.use(cors())
 app.use(express.json())
 
+app.get("/", (req, res) => {
+  res.send("Store Inventory API is running 🚀");
+});
+
 const productRoutes = require("./routes/productRoutes")
 
 app.use("/products", productRoutes)
